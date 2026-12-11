@@ -36,16 +36,6 @@ It provides a centralized platform for customers and authorized staff to manage 
 - Administrative Dashboard
 - Order and Business Reports
 
-### Technology Stack
-
-- Frontend: React
-- Programming Language: TypeScript
-- Build Tool: Vite
-- Backend: Express.js
-- Styling: Tailwind CSS
-- Icons: Lucide React
-- Runtime: Node.js
-
 ### System Architecture
 
 The application follows a web-based client-server architecture.
