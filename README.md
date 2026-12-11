@@ -1,95 +1,83 @@
 
 # A.A. MASTER NIG. LTD
-## Secure Web-Based Cement Ordering System
+### Secure Web-Based Cement Ordering System
 
-A secure web-based cement ordering and management system developed for A.A. Master Nig. Ltd., an authorized Sokoto Cement merchant.
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-Software%20Development-blue"/>
+  <img src="https://img.shields.io/badge/Status-Deployed-success"/>
+  <img src="https://img.shields.io/badge/Platform-Web%20Application-orange"/>
+</p>
 
-### Project Overview
+## About the Project
 
-The system was designed and implemented to digitalize cement ordering, customer management, stock registration, payment verification, and business operations.
+The **A.A. Master Nig. Ltd Cement Ordering System** is a secure web-based application developed to digitalize and streamline cement ordering and business operations.
 
-It provides a centralized platform for customers and authorized staff to manage cement orders and monitor business activities efficiently.
+The system provides a centralized platform for managing customer orders, payment verification, stock registration, and administrative activities while improving operational efficiency, transparency, and accountability.
 
-### Project Objectives
-
-- To simplify cement ordering processes.
-- To improve order processing and management.
-- To provide secure user authentication.
-- To implement role-based access control.
-- To improve stock and inventory management.
-- To support payment verification.
-- To improve operational transparency and accountability.
-
-### Key System Features
+## Key Features
 
 - Customer Registration and Authentication
-- Customer Dashboard
-- Cement Catalogue and Pricing
-- Online Cement Ordering
-- Order Tracking and Management
-- Manager Order Approval
+- Cement Catalogue and Online Ordering
+- Order Management and Approval
 - Role-Based Access Control (RBAC)
-- Staff and User Management
+- Manager and Staff Management
 - Cement Stock Registration
 - Payment Verification
 - Sales and Revenue Monitoring
 - Administrative Dashboard
-- Order and Business Reports
 
-### System Architecture
+## Technology Stack
 
-The application follows a web-based client-server architecture.
+- React
+- TypeScript
+- Vite
+- Express.js
+- Node.js
+- Tailwind CSS
 
-The frontend provides the user interface, while the backend handles application requests and business operations.
+## Live Application
 
-### Installation and Setup
+[Visit the Live System](https://capstone-cement-company.onrender.com)
 
-1. Clone the repository:
+## Installation
 
-   git clone https://github.com/abdoulmaster/cement-ordering-system.git
+Clone the repository:
 
-2. Navigate into the project directory:
+```bash
+git clone https://github.com/abdoulmaster/cement-ordering-system.git
+```
 
-   cd cement-ordering-system
+Install dependencies:
 
-3. Install dependencies:
+```bash
+npm install
+```
 
-   npm install
+Start the development server:
 
-4. Configure environment variables using the provided .env.example file.
+```bash
+npm run dev
+```
 
-5. Start the development server:
+## Project Repository
 
-   npm run dev
+[View Source Code on GitHub](https://github.com/abdoulmaster/cement-ordering-system)
 
-### Available Commands
+## Project Information
 
-- npm run dev - Start development server.
-- npm run build - Build production files.
-- npm run start - Start the application server.
-- npm run preview - Preview production build.
-- npm run lint - Check TypeScript errors.
+| Item | Details |
+|---|---|
+| Project Title | Secure Web-Based Cement Ordering System |
+| Case Study | A.A. Master Nig. Ltd. |
+| Author | Abdulrahim Ahmad Master |
+| Programme | MSc Information Technology |
+| Specialization | Cybersecurity and Digital Forensics |
+| Institution | Iconic Open University |
 
-### Live Deployment
+---
 
-Live Application:
-https://capstone-cement-company.onrender.com
-
-### Project Repository
-
-https://github.com/abdoulmaster/cement-ordering-system
-
-### Project Author
-
-Abdulrahim Ahmad Master
-
-Master of Information Technology (MIT)
-Cybersecurity and Digital Forensics
-
-### Project Case Study
-
-A.A. Master Nig. Ltd.
-
-### Academic Project
-
-Developed as a postgraduate software development project.
+<p align="center">
+  **A.A. MASTER NIG. LTD**
+  <br/>
+  *Digitalizing Cement Ordering and Business Operations.*
+</p>
