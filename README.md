@@ -39,30 +39,6 @@ The system provides a centralized platform for managing customer orders, payment
 
 [Visit the Live System](https://capstone-cement-company.onrender.com)
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/abdoulmaster/cement-ordering-system.git
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-## Project Repository
-
-[View Source Code on GitHub](https://github.com/abdoulmaster/cement-ordering-system)
-
 ## Project Information
 
 | Item | Details |
